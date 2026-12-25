@@ -1,0 +1,11 @@
+[package]
+name = "kaputnik"
+description = "Fly a rocket file from the command line."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+kaputnik-flight = { path = "../flight" }

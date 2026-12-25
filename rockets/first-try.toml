@@ -1,0 +1,3 @@
+# The Whisper engine is made for space. In thick air it can't even lift its own tank.
+name = "First Try"
+stack = ["capsule", "tank", "engine-space"]

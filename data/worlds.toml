@@ -1,0 +1,8 @@
+# Metres, m/s², seconds, kg/m³.
+# A quarter of Earth's size. On anything smaller a rocket with one stage reaches orbit, and nobody needs a second.
+[home]
+name = "Oops"
+radius = 1_600_000
+gravity = 9.81
+day = 43_200
+air = { density = 1.225, scale_height = 7_000, top = 100_000 }

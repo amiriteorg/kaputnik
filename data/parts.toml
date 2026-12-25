@@ -1,0 +1,44 @@
+# Kilograms, metres, newtons, seconds. The names are our own.
+[capsule]
+name = "Tin Can capsule"
+mass = 1_100
+diameter = 1.4
+drag = 0.25
+steers = true
+
+[probe]
+name = "Grapefruit probe"
+mass = 40
+diameter = 0.5
+drag = 0.3
+steers = true
+
+[ring]
+name = "Second Thoughts separation ring"
+mass = 60
+diameter = 1.4
+separates = true
+
+[tank]
+name = "Bathtub tank"
+mass = 450
+propellant = 4_000
+diameter = 1.4
+
+[tank-small]
+name = "Bucket tank"
+mass = 140
+propellant = 1_200
+diameter = 1.4
+
+[engine-lift]
+name = "Grumble engine"
+mass = 900
+diameter = 1.4
+engine = { thrust = 260_000, isp_sea = 260, isp_vacuum = 300 }
+
+[engine-space]
+name = "Whisper engine"
+mass = 250
+diameter = 1.4
+engine = { thrust = 40_000, isp_sea = 120, isp_vacuum = 340 }
