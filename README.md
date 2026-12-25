@@ -21,7 +21,7 @@ cargo run -- rockets/second-try.toml    # reaches orbit
 ```
 
 ```
-Second Try, 18.3 t on the pad at Oops
+Second Try, 18.3 t on the pad on Pond
 
 Stage   Mass     Thrust to weight   Change of speed
 1        18.3 t               1.25          3125 m/s

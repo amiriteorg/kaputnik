@@ -98,12 +98,18 @@ one to five tanks under one engine, and Second Try with its two stages, on world
 
 On a smaller world one stage is enough, and nobody needs to learn why rockets have more.
 
-The other nicknames of that December give the names: **Oops** is home, **Dud** its grey moon, **Flop** the red desert,
-**Puff** the gas giant, and **Sputter** its moon of volcanoes.
+Each world has a plain name that says what it is:
 
-The crew are crash-test dummies. They volunteered. Nobody has to feel bad about the first forty rockets.
+| | |
+| --- | --- |
+| **Pond** | Home. Blue, wet, with air you can breathe |
+| **Pebble** | Its moon. Grey, small, no air. The first place to land |
+| **Rust** | A cold red desert with thin air |
+| **Bubble** | A giant made of gas. Nothing to stand on |
+| **Kettle** | A moon of Bubble, full of volcanoes |
 
-These names and the crew are a proposal. They are easy to change before milestone 1, and hard to change after it.
+The crew are **rubber ducks** in space helmets. They float after a splashdown, squeak when they land hard, and never get
+hurt.
 
 ## What can go wrong
 
@@ -124,6 +130,5 @@ the next one starts. The flight core was written directly with Claude Code.
 
 ## Next
 
-1. Decide on the worlds' names and the crew.
-2. Write the brief for milestone 1.
-3. Find the three people who have never played a game like this.
+1. Build milestone 1, the first launch by hand.
+2. Find the three people who have never played a game like this.

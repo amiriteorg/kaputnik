@@ -33,7 +33,7 @@ fn fly(file: &str) -> Result<End, String> {
     let rocket = Rocket::read(&text, &parts)?;
 
     println!(
-        "{}, {:.1} t on the pad at {}\n",
+        "{}, {:.1} t on the pad on {}\n",
         rocket.name,
         rocket.mass_from(0) / 1000.0,
         home.name
